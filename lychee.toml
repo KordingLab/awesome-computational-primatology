@@ -41,6 +41,9 @@ remap = [
     # Frontiers (10.3389) intermittently answers GitHub runners with 500 for valid
     # articles (failed the scheduled checks of 2026-11-09 and 2026-11-16, issue #70).
     'https://doi\.org/(10\.3389/.+) https://doi.org/api/handles/$1',
+    # GRO.data (Göttingen Dataverse, 10.25625) loops /citation -> /citation and then
+    # hangs or answers 503 (scheduled check of 2026-11-30, issue #80); the DOI resolves.
+    'https://doi\.org/(10\.25625/.+) https://doi.org/api/handles/$1',
 ]
 
 # Success codes. The whole 2xx range is needed because IEEE Xplore (via doi.org) and
