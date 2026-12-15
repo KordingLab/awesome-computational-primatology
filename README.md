@@ -70,6 +70,10 @@ By sharing your datasets and models, you contribute to advancing primatology and
 ### Projects
 | Year | Paper | Topic | Animal | Model? | Data? | Image/Video Count |
 |------|-----|-------|---------|------------|---------------|-------------|
+| 2027 | [Beyond Humans](https://doi.org/10.1016/j.imavis.2026.106279) | FR | Cross-species | N/A | N/A | N/A |
+| 2026 | [PrimateFace](https://doi.org/10.5281/zenodo.24690049) | FD, FLE, FR, FAC | Cross-genus | [Yes](https://github.com/KordingLab/PrimateFace) | [Yes](https://github.com/KordingLab/PrimateFace) | 200K+ images |
+| 2026 | [Markus et al.](https://doi.org/10.1038/s41598-026-83129-7) | BR | Monkey | N/A | N/A | N/A |
+| 2026 | [Towards 24-hour welfare monitoring](https://doi.org/10.1098/rsos.261536) | PD, FR | Chimpanzee | N/A | N/A | 383 videos |
 | 2026 | [GorillaWatch](https://doi.org/10.1109/wacv61042.2026.00807) | FD, FR | Gorilla | [Yes](https://huggingface.co/gorilla-watch) | [Yes](https://huggingface.co/datasets/gorilla-watch/Gorilla-SPAC-Wild) | 160,818 images (135 individuals) |
 | 2026 | [Freebie](https://doi.org/10.64898/2026.11.11.765959) | HPE | NHP | N/A | N/A | N/A |
 | 2026 | [Tracking Is Not Sensing](https://doi.org/10.48550/arXiv.2610.33661) | O | Marmoset | N/A | N/A | N/A |
@@ -85,7 +89,6 @@ By sharing your datasets and models, you contribute to advancing primatology and
 | 2026 | [MacAction](https://doi.org/10.1371/journal.pbio.3003880) | AM, 3D BPE | Macaque | [Yes](https://github.com/martinivis/MacAction) | N/A | N/A |
 | 2026 | [Iwata et al.](https://doi.org/10.64898/2026.06.07.730757) | 3D BPE, AM, O | Marmoset | N/A | N/A | 90 h video (8 views) |
 | 2026 | [APG-DynaFFNet](https://doi.org/10.1016/j.array.2026.101079) | 2D BPE | Cross-species | N/A | N/A | N/A |
-| 2026 | [Beyond Humans](https://doi.org/10.48550/arXiv.2606.09353) | FR | Cross-species | N/A | N/A | N/A |
 | 2026 | [Schneider et al.](https://doi.org/10.48550/arXiv.2607.01396) | PD | Howler monkey | [Yes](https://github.com/Virtual-Humans-Lab/HowlerApp) | N/A | N/A |
 | 2026 | [TaxonRL](https://doi.org/10.1109/wacv61042.2026.00245) | FR, SI | Cross-species | [Code only](https://github.com/max-vkl/TaxonRL) | [Yes](https://huggingface.co/maxvonk) | 184,070 primate pairs (198 individuals) |
 | 2026 | [BigMaQ](https://doi.org/10.48550/arXiv.2602.19874) | BPE, BR, AM | Macaque | N/A | N/A | N/A |
@@ -98,12 +101,12 @@ By sharing your datasets and models, you contribute to advancing primatology and
 | 2026 | [AlphaChimp](https://doi.org/10.1007/s11263-026-02867-3) | PD, BR | Chimp | [Yes](https://github.com/ShirleyMaxx/AlphaChimp?tab=readme-ov-file) | [ChimpAct](https://github.com/ShirleyMaxx/ChimpACT?tab=readme-ov-file#data) | N/A |
 | 2026 | [PRIMAT (Vogg et al.)](https://doi.org/10.1371/journal.pone.0347669) | 2D BPE | Cross-species | N/A | N/A | N/A |
 | 2026 | [Xing et al.](https://doi.org/10.7554/elife.105034) | O | Marmoset | N/A | N/A | N/A |
+| 2025 | [Wu et al.](https://doi.org/10.1109/asru65441.2025.11434811) | AV | Marmoset | N/A | N/A | N/A |
 | 2025 | [Huang et al.](https://doi.org/10.1109/ICASSP49660.2025.10887625) | BR | Macaque | N/A | N/A | N/A |
 | 2025 | [Mueller et al.](https://doi.org/10.48550/arXiv.2509.12193) | BR | Apes | [Yes](https://github.com/ecker-lab/dap-behavior) | N/A | N/A |
 | 2025 | [SILVI](https://doi.org/10.48550/arXiv.2511.03819) | PD, BR | Cross-species | N/A | N/A | N/A |
 | 2025 | [Luo et al.](https://doi.org/10.1080/10888705.2025.2542844) | PD, BR | Gibbon | N/A | N/A | N/A |
 | 2025 | [Lubetkin et al.](https://doi.org/10.1145/3768539.3768558) | FD, FR | Chimp | N/A | N/A | N/A |
-| 2025 | [PrimateFace](https://doi.org/10.1101/2025.08.12.669927) | FD, FLE, FR, FAC | Cross-genus | [Yes](https://github.com/KordingLab/PrimateFace) | [Yes](https://github.com/KordingLab/PrimateFace) | 200K+ images |
 | 2025 | [PanAf-FGBG](https://doi.org/10.1109/cvpr52734.2025.00511) | PD, BR | Chimp | N/A | [Yes](https://obrookes.github.io/panaf-fgbg.github.io/) | TBD |
 | 2025 | [PriVi](https://doi.org/10.48550/arXiv.2511.09675) | PD, BR | Apes | [Yes](https://github.com/ecker-lab/privi) | [Yes](https://doi.org/10.25625/YC3UQU) | 424 h video |
 | 2025 | [Iashin et al.](https://doi.org/10.1109/icipw68931.2025.11386034) | FD, FR | Chimp | [Yes](https://github.com/v-iashin/ChimpUFE) | N/A | N/A |
@@ -119,7 +122,6 @@ By sharing your datasets and models, you contribute to advancing primatology and
 | 2024 | [Gris et al.](https://doi.org/10.30802/AALAS-JAALAS-23-000056) | FD, O | Macaque | N/A | N/A | N/A |
 | 2024 | [LabGym](https://doi.org/10.1007/s10329-024-01123-x) | BR | Macaque | [Yes](https://github.com/umyelab/LabGym) | Yes | N/A |
 | 2024 | [Menegas et al.](https://doi.org/10.1101/2024.08.30.610159) | BR | Marmoset | N/A | N/A | N/A |
-| 2024 | [Wu et al.](https://doi.org/10.48550/arXiv.2410.23279) | AV | Marmoset | N/A | N/A | N/A |
 | 2024 | [Batist et al.](https://doi.org/10.1002/ajp.23599) | AV | Lemur | [Yes](https://github.com/emmanueldufourq/PAM_TransferLearning) | N/A | N/A |
 | 2024 | [Mimura et al.](https://doi.org/10.1038/s42003-024-06786-2) | BR | Macaque, Marmoset | N/A | N/A | N/A |
 | 2024 | [Kaneko et al.](https://doi.org/10.1016/j.cub.2024.05.033) | 3D BPE | Marmoset | N/A | N/A | N/A |
