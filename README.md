@@ -71,6 +71,8 @@ By sharing your datasets and models, you contribute to advancing primatology and
 | Year | Paper | Topic | Animal | Model? | Data? | Image/Video Count |
 |------|-----|-------|---------|------------|---------------|-------------|
 | 2027 | [Beyond Humans](https://doi.org/10.1016/j.imavis.2026.106279) | FR | Cross-species | N/A | N/A | N/A |
+| 2026 | [Brima et al.](https://doi.org/10.48550/arxiv.2612.14438) | AV | Pan troglodytes | N/A | N/A | N/A |
+| 2026 | [PrimateBench](https://doi.org/10.48550/arxiv.2612.16410) | BR, PD | Cross-species | N/A | N/A | N/A |
 | 2026 | [PrimateFace](https://doi.org/10.5281/zenodo.24690049) | FD, FLE, FR, FAC | Cross-genus | [Yes](https://github.com/KordingLab/PrimateFace) | [Yes](https://github.com/KordingLab/PrimateFace) | 200K+ images |
 | 2026 | [Markus et al.](https://doi.org/10.1038/s41598-026-83129-7) | BR | Monkey | N/A | N/A | N/A |
 | 2026 | [Towards 24-hour welfare monitoring](https://doi.org/10.1098/rsos.261536) | PD, FR | Chimpanzee | N/A | N/A | 383 videos |
